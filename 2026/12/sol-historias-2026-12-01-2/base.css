@@ -1,0 +1,6 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:Poppins,'Noto Color Emoji',sans-serif;position:relative}
+.logo{position:absolute;top:270px;left:80px;display:flex;align-items:center;gap:18px;font-weight:700;font-size:46px;letter-spacing:-1.5px}
+h1{font-weight:800;letter-spacing:-3px;line-height:1.02}
+.st{display:inline-block;font-weight:800;border-radius:28px;padding:18px 40px;box-shadow:0 10px 0 rgba(0,0,0,.18)}
